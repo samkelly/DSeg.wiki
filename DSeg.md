@@ -23,9 +23,9 @@ localization, or more generally, whole-image *understanding*. The interdependenc
 between these crucial computer vision tasks and segmentation is undeniable, and often
 frustrating. A chicken-and-egg scenario quickly arises:
 
-> How can you properly find the outline of an object without knowing what it is? How,
-on the other hand, can you begin to understand the context and identity of an object,
-before determining its extents?
+> How can you properly find the outline of an object without knowing what it is?
+> On the other hand, how can you begin to understand the context and identity of
+an object, before determining its extents?
 
 One "neat trick" that partially alleviates this issue is the superpixel segmentation
 algorithm. Superpixels arise from a clever, over-segmentation of the original image.
