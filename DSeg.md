@@ -14,3 +14,5 @@ of object class B?). Below we derive, through demonstration, the basic form of
 DSeg, present preliminary experimental results, and discuss future work,
 additional enhancements, and alternate formulations that could help DSeg *make
 feature extraction great again!*
+
+## Motivation
