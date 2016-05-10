@@ -99,8 +99,8 @@ variable lighting. The rendering of these images is covered in greater depth in 
 ## Related Work
 
 Of particular importance to this project are the original SLIC superpixel segmentation
-routine [1], gSLICr [2], the state-of-the-art CUDA implementation of SLIC, as well as
-VLFeat [3], OpenCV [4], and the Boost C++ library [5].
+routine [3], gSLICr [4], the state-of-the-art CUDA implementation of SLIC, as well as
+VLFeat [5], OpenCV [6], and the Boost C++ library [7].
 
 The authors of [6] derive a *fully convolutional* model capable of semantic segmentation.
 As with DSeg, their network performs superpixel-wise classification, resulting in fully
@@ -109,31 +109,34 @@ than one superpixel at a time, but as a result, their approach is more of an end
 detection and segmentation solution than a feature extraction pipeline that might be of
 some help to high level computer vision tasks.
 
-In [7], the authors leverage a similar synthetic data scheme whereby commodity 3D models
+In [8], the authors leverage a similar synthetic data scheme whereby commodity 3D models
 are used to augment and/or replace real-world images in lieu of sufficient training data.
-This idea first appeared in the 2014 RAPTOR technical report [8], from which this project
+This idea first appeared in the 2014 RAPTOR technical report [1], from which this project
 originally evolved.
 
 ## References
 
-1. Radhakrishna Achanta, Appu Shaji, Kevin Smith, Aurelien Lucchi, Pascal Fua, and Sabine
+1. Sam Kelly, Jeff Byers, David Aha, "RAPTOR Technical Report", *NCARAI Technical Note, Navy
+   Center for Applied Research in Artificial Intelligence*. September 2014.
+
+2. J. Xiao, J. Hays, K. Ehinger, A. Oliva, and A. Torralba. "SUN Database: Large-scale
+   Scene Recognition from Abbey to Zoo", *IEEE Conference on Computer Vision and Pattern Recognition*, 2010.
+
+3. Radhakrishna Achanta, Appu Shaji, Kevin Smith, Aurelien Lucchi, Pascal Fua, and Sabine
    S`usstrunk, "SLIC Superpixels", *EPFL Technical Report 149300*. June 2010.
 
-2. Carl Yuheng Ren, Victor Adrian Prisacariu, and Ian D Reid, "gSLICr: SLIC superpixels
+4. Carl Yuheng Ren, Victor Adrian Prisacariu, and Ian D Reid, "gSLICr: SLIC superpixels
    at over 250Hz", *ArXiv e-prints, 1509.04232*. September 2015.
 
-3. "VLFeat", http://ivrl.epfl.ch/research/superpixels
+5. "VLFeat", http://ivrl.epfl.ch/research/superpixels
 
-4. "OpenCV", http://opencv.org/
+6. "OpenCV", http://opencv.org/
 
-5. "Boost C++ Libraries", http://boost.org
+7. "Boost C++ Libraries", http://boost.org
 
-6. Jonathan Long, Evan Shelhamer, and Trevor Darrell. "Fully convolutional networks for
+8. Jonathan Long, Evan Shelhamer, and Trevor Darrell. "Fully convolutional networks for
    semantic segmentation." *Proceedings of the IEEE Conference on Computer Vision and
    Pattern Recognition*. 2015.
 
-7. Xingchao Peng, Baochen Sun, Karim Ali, Kate Saenko, "Learning Deep Object Detectors from
+9. Xingchao Peng, Baochen Sun, Karim Ali, Kate Saenko, "Learning Deep Object Detectors from
    3D Models", *ArXiv e-prints, 1412.7122v4*. October 2015.
-
-8. Sam Kelly, Jeff Byers, David Aha, "RAPTOR Technical Report", *NCARAI Technical Note, Navy
-   Center for Applied Research in Artificial Intelligence*. September 2014.
