@@ -76,14 +76,25 @@ use synthetic renderings of 3D models to generate training data that:
 ![Hamina Missile Boat](http://i.imgur.com/xryMdTz.jpg?1)
 *3D rendering of a Hamina-class missile boat, one of the models used to train DSeg*
 
-## DSeg Feature Extraction
+## DSeg Feature Extraction Pipeline
 
 In this section we outline the details of the DSeg feature extraction pipeline and comment
 on the major design decisions and possible future work and/or alterations.
 
-### DSeg: Step 1
+### Image Data Sources
 
-asdjfalk asjdflak jlk asdf
+DSeg requires a synthetic data source (i.e. a 3D model of the object that is to be learned)
+to generate *class-positive* training samples, and a "real-world" image source, preferably
+scene images, to generate *class-negative* training samples. That is, we use synthetic data
+to generate *positive* examples of our object class's superpixels, and we use real-world data
+to generate *negative* examples of our object class's superpixels.
+
+For this project, we used the high quality ships 3D model dataset from [1], and SUN2012 [2]
+for real-world scene images. In particular, we randomly sampled 2000 images from [2],
+and for each 3D model in [1], we rendered 27,000 auto-scaled, auto-cropped poses uniformly
+distributed across the space off possible poses, at a fixed camera distance, and with slightly
+variable lighting. The rendering of these images is covered in greater depth in [1].
+
 
 ## Related Work
 
