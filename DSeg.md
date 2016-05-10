@@ -21,6 +21,6 @@ Many who work or dabble in computer vision have noticed the intrinsic, deep coup
 between image *segmentation* and higher-level tasks, such as detection, classification,
 localization, or more generally, whole-image *understanding*. The interdependence
 between these crucial computer vision tasks and segmentation is undeniable, and often
-frustrating. A chicken-and-egg scenario quickly arises: How can you find the outline of
-an object without understanding it? How too can you begin to understand the context and
-identity of said object before determining its extents?
+frustrating. A chicken-and-egg scenario quickly arises: How can you properly find the
+outline of an object without knowing what it is? How too can you begin to understand
+the context and identity of said object, before determining its extents?
