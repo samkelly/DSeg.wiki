@@ -72,6 +72,7 @@ use synthetic renderings of 3D models to generate training data that:
 * Can be tuned to vary scale, rotation, translation, lighting settings, and even occlusion
 * *Already segmented* (at every possible pose) without the need for human labeling
 * Easy to generate, no humans required once a 3D model is made
+* Fast to render -- much faster than manually taking pictures
 
 ![Hamina Missile Boat](http://i.imgur.com/xryMdTz.jpg?1)
 *3D rendering of a Hamina-class missile boat, one of the models used to train DSeg*
