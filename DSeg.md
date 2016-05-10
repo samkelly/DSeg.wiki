@@ -93,6 +93,7 @@ some help to high level computer vision tasks.
 
 1. Radhakrishna Achanta, Appu Shaji, Kevin Smith, Aurelien Lucchi, Pascal Fua, and Sabine
    S`usstrunk, *SLIC Superpixels*, EPFL Technical Report 149300, June 2010
+
 2. Carl Yuheng Ren and Victor Adrian Prisacariu and Ian D Reid, *gSLICr: SLIC superpixels
    at over 250Hz*, ArXiv e-prints, 1509.04232, September 2015
 
