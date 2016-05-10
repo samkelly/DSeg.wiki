@@ -21,6 +21,17 @@ Many who work or dabble in computer vision have noticed the intrinsic, deep coup
 between image *segmentation* and higher-level tasks, such as detection, classification,
 localization, or more generally, whole-image *understanding*. The interdependence
 between these crucial computer vision tasks and segmentation is undeniable, and often
-frustrating. A chicken-and-egg scenario quickly arises: How can you properly find the
-outline of an object without knowing what it is? How too can you begin to understand
-the context and identity of said object, before determining its extents?
+frustrating. A chicken-and-egg scenario quickly arises:
+
+How can you properly find the outline of an object without knowing what it is? How,
+on the other hand, can you begin to understand the context and identity of an object,
+before determining its extents?
+
+One "neat trick" that partially alleviates this issue is the superpixel segmentation
+algorithm. Superpixels arise from a clever, over-segmentation of the original image.
+Once the superpixel algorithm has been run, virtually all major and most minor edges
+and boundaries in the image will fall on some boundary or another between two
+superpixels. This fact exposes an intriguing trade-off: after running the superpixel
+algorithm, we can rest assured that virtually all edges and boundaries of interest
+have been found. That said, we unfortunately *also* have to deal with a large number
+of 
