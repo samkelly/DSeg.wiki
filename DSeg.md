@@ -94,6 +94,15 @@ are used to augment and/or replace real-world images in lieu of sufficient train
 This idea first appeared in the 2014 RAPTOR technical report [8], from which this project
 originally evolved.
 
+## DSeg Feature Extraction
+
+In this section we outline the details of the DSeg feature extraction pipeline and comment
+on the major design decisions and possible future work and/or alterations.
+
+### DSeg: Step 1
+
+asdjfalk asjdflak jlk asdf
+
 ## References
 
 1. Radhakrishna Achanta, Appu Shaji, Kevin Smith, Aurelien Lucchi, Pascal Fua, and Sabine
@@ -116,13 +125,4 @@ originally evolved.
    3D Models", *ArXiv e-prints, 1412.7122v4*. October 2015.
 
 8. Sam Kelly, Jeff Byers, David Aha, "RAPTOR Technical Report", *NCARAI Technical Note, Navy
-   Center for Applied Research in Artificial Intelligence*. September 2014
-
-## DSeg Feature Extraction
-
-In this section we outline the details of the DSeg feature extraction pipeline and comment
-on the major design decisions and possible future work and/or alterations.
-
-### DSeg: Step 1
-
-asdjfalk asjdflak jlk asdf
+   Center for Applied Research in Artificial Intelligence*. September 2014.
