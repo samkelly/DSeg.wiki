@@ -1,4 +1,4 @@
-# DSeg: Invariant Superpixel Features for Object Detection
+# DSeg: Invariant Superpixel Features for Object Detection & Localization
 by Sam Kelly
 
 ## Introducing DSeg
