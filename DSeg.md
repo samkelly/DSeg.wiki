@@ -79,7 +79,7 @@ use synthetic renderings of 3D models to generate training data that:
 ## Related Work
 
 Of particular importance to this project are the original SLIC superpixel segmentation
-routine [1], gSLICr [2] (the state-of-the-art CUDA implementation of SLIC), as well as
+routine [1], gSLICr [2], the state-of-the-art CUDA implementation of SLIC, as well as
 VLFeat [3], OpenCV [4], and the Boost C++ library [5].
 
 The authors of [6] derive a *fully convolutional* model capable of semantic segmentation.
