@@ -1,7 +1,7 @@
 # DSeg: Invariant Superpixel Features for Object Detection
 by Sam Kelly
 
-## Overview
+## Introducing DSeg
 
 DSeg is a novel superpixel-based feature designed to be useful in semantic
 segmentation, object detection, and pose-estimation/localization tasks. DSeg
