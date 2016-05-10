@@ -51,7 +51,7 @@ unique superpixels.
 
 From this example, several intuitions arise:
 * Superpixels tend to hug salient features and edges in the image
-* Superpixels that differ greatly from the "standard" hexagonal (or rectangular)
+* "Weird" Superpixels that differ greatly from the standard hexagonal (or rectangular)
   shape tend to segment points of interest
 * "Boring" superpixels are part of something larger than themselves, and can often
   be combined with adjacent superpixels
