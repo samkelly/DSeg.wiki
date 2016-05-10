@@ -72,3 +72,4 @@ use synthetic renderings of 3D models to generate training data that:
 * Is already segmented (at every possible pose) without the need for human labeling
 
 ![Hamina Missile Boat](http://i.imgur.com/xryMdTz.jpg?1)
+*3D rendering of a Hamina-class missile boat, one of the models used to train DSeg*
