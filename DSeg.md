@@ -28,6 +28,8 @@ frustrating. A chicken-and-egg scenario quickly arises:
 > On the other hand, how can you begin to understand the context and identity of
 an object, before determining its extents?
 
+### Superpixels
+
 One "neat trick" that partially alleviates this issue is the superpixel segmentation
 algorithm. Superpixels arise from a clever, over-segmentation of the original image.
 Once the superpixel algorithm has been run, virtually all major and most minor edges
