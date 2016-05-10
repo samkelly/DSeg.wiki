@@ -92,8 +92,23 @@ to generate *negative* examples of our object class's superpixels.
 For this project, we used the high quality ships 3D model dataset from [1], and SUN2012 [2]
 for real-world scene images. In particular, we randomly sampled 2000 images from [2],
 and for each 3D model in [1], we rendered 27,000 auto-scaled, auto-cropped poses uniformly
-distributed across the space off possible poses, at a fixed camera distance, and with slightly
-variable lighting. The rendering of these images is covered in greater depth in [1].
+distributed across the space off possible poses at 128 x 128, at a fixed camera distance,
+and with slightly variable lighting. The rendering of these images is covered in greater
+depth in [1].
+
+### Step 1: Segmentation
+
+SLIC [3] is the state-of-the-art method for performing superpixel segmentation, whereas
+gSLICr [4] is a CUDA implementation of SLIC that can perform superpixel segmentation at
+over 250 Hz. Ideally we would use gSLICr in our pipeline, however significant modifications
+would need to be made to gSLICr to make it possible to extract the pixel boundaries of the
+generated superpixels, so we settled on the slower, VLFeat [5] implementation of SLIC.
+
+We run SLIC on each image in our training set with a constant regularization parameter of
+4000 (so as to avoid over-sensitivity to illumination). We do this over a range of 25
+different grid sizes to ensure we capture all of the possible superpixel shapes that
+could occur within our object (or couldn't occur, in the case of negative examples). For
+positive examples, it is necessary to ignore superpixels that 
 
 
 ## Related Work
