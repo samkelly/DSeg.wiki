@@ -105,9 +105,8 @@ originally evolved.
 7. Xingchao Peng, Baochen Sun, Karim Ali, Kate Saenko, *Learning Deep Object Detectors from
    3D Models*, ArXiv e-prints, 1412.7122v4, October 2015
 
-7. Sam Kelly, Jeff Byers, David Aha, *RAPTOR Technical Report*, NCARAI Technical Note, Naval
-   Research Laboratory, Navy Center for Applied Research in Artificial Intelligence, September
-   2014
+7. Sam Kelly, Jeff Byers, David Aha, *RAPTOR Technical Report*, NCARAI Technical Note, Navy
+   Center for Applied Research in Artificial Intelligence, September 2014
 
 ## DSeg Feature Extraction
 
