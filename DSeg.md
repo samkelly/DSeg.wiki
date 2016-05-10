@@ -50,8 +50,8 @@ anchor, and railing of the carrier) are almost perfectly segmented by highly
 unique superpixels.
 
 From this example, several intuitions arise:
-* In general, Superpixels tend to hug salient features and edges in the image
-* "Weird" Superpixels that differ greatly from the standard hexagonal (or rectangular)
+* In general, superpixels tend to hug salient features and edges in the image
+* "Weird" superpixels that differ greatly from the standard hexagonal (or rectangular)
   shape are more likely to segment points of interest
 * "Boring" superpixels are part of something larger than themselves, and can often
   be combined with adjacent superpixels
