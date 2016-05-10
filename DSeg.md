@@ -70,7 +70,7 @@ use synthetic renderings of 3D models to generate training data that:
 * Covers the full range of poses of the object in question, with the ability to render
   arbitrary poses on the fly
 * Can be tuned to vary scale, rotation, translation, lighting settings, and even occlusion
-* Is already segmented (at every possible pose) without the need for human labeling
+* *Already segmented* (at every possible pose) without the need for human labeling
 * Easy to generate, no humans required once a 3D model is made
 
 ![Hamina Missile Boat](http://i.imgur.com/xryMdTz.jpg?1)
