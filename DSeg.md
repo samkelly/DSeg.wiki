@@ -76,6 +76,23 @@ use synthetic renderings of 3D models to generate training data that:
 ![Hamina Missile Boat](http://i.imgur.com/xryMdTz.jpg?1)
 *3D rendering of a Hamina-class missile boat, one of the models used to train DSeg*
 
+## Related Work
+
+Of particular importance to this project are the original SLIC superpixel segmentation
+routine [1], gSLICr [2] (the state-of-the-art CUDA implementation of SLIC), as well as
+VLFeat [3], OpenCV [4], and the Boost C++ library [5].
+
+The authors of [6] derive a *fully convolutional* model capable of semantic segmentation.
+As with DSeg, their network performs superpixel-wise classification, resulting in fully
+segmented object proposals. Unlike DSeg, their network can analyze an entire image rather
+than one superpixel at a time, but as a result, their approach is more of an end-to-end
+detection and segmentation solution than a feature extraction pipeline that might be of
+some help to high level computer vision tasks.
+
+### References
+
+1. Radhakrishna Achanta, Appu Shaji, Kevin Smith, Aurelien Lucchi, Pascal Fua, and Sabine
+   S`usstrunk, *SLIC Superpixels*, EPFL Technical Report 149300, June 2010
 
 ## DSeg Feature Extraction
 
