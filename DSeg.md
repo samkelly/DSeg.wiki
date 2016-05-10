@@ -36,5 +36,6 @@ Once the superpixel algorithm has been run, virtually all major and most minor e
 and boundaries in the image will fall on some boundary or another between two
 superpixels. This fact exposes an intriguing trade-off: after running the superpixel
 algorithm, we can rest assured that virtually all edges and boundaries of interest
-have been found. That said, we unfortunately *also* have to deal with a large number
-of 
+have been found *somewhere* encoded in our superpixels. That said, we unfortunately
+*also* have to deal with a large number of inconsequential or non-existent
+boundaries and edges.
