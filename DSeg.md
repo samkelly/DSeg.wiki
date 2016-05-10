@@ -82,6 +82,6 @@ use synthetic renderings of 3D models to generate training data that:
 In this section we outline the details of the DSeg feature extraction pipeline and comment
 on the major design decisions and possible future work and/or alterations.
 
-## DSeg: Step 1
+### DSeg: Step 1
 
 asdjfalk asjdflak jlk asdf
