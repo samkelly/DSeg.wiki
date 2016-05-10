@@ -47,8 +47,10 @@ within the image, and tend to take on abnormal or unique shapes when they contai
 salient object features. For example, in the superpixel segmentation of the below
 aircraft carrier, notice that the most salient object features (the radar array,
 anchor, and railing of the carrier) are almost perfectly segmented by highly
-unique superpixels. Thus it could be said that:
+unique superpixels.
 
+From this example, several intuitions arise:
 * Superpixels tend to hug salient features and edges in the image
-* Superpixels that differ greatly from the standard hexagonal (or rectangular)
+* Superpixels that differ greatly from the "standard" hexagonal (or rectangular)
   shape tend to segment points of interest
+* "Boring" superpixels are part of something larger than themselves 
