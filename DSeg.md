@@ -19,7 +19,7 @@ feature extraction great again!*
 
 Many who work or dabble in computer vision have noticed the intrinsic, deep coupling
 between image *segmentation* and higher-level tasks, such as detection, classification,
-localization, or more generally, whole-image *understanding*. This interdependence
+localization, or more generally, whole-image *understanding*. The interdependence
 between these crucial computer vision tasks and segmentation is undeniable, and often
 frustrating. A chicken-and-egg scenario quickly arises: How can you find the outline of
 an object without understanding it? How too can you begin to understand the context and
