@@ -31,7 +31,7 @@ an object, before determining its extents?
 ### Superpixels
 
 One "neat trick" that partially alleviates this issue is the superpixel segmentation
-algorithm. Superpixels arise from a clever, over-segmentation of the original image.
+algorithm. Superpixels arise from a clever, *over*-segmentation of the original image.
 Once the superpixel algorithm has been run, virtually all major and most minor edges
 and boundaries in the image will fall on some boundary or another between two
 superpixels. This fact exposes an intriguing trade-off: after running the superpixel
