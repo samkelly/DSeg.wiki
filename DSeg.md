@@ -49,6 +49,8 @@ aircraft carrier, notice that the most salient object features (the radar array,
 anchor, and railing of the carrier) are almost perfectly segmented by highly
 unique superpixels.
 
+![](https://storage.googleapis.com/durosoft-shared/delvr/contours_235.png)
+
 From this example, several intuitions arise:
 * In general, superpixels tend to hug salient features and edges in the image
 * "Weird" superpixels that differ greatly from the standard hexagonal (or rectangular)
