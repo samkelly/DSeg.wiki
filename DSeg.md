@@ -68,7 +68,7 @@ and the maturity of modern 3D rendering pipelines has created ample opportunity 
 use synthetic renderings of 3D models to generate training data that:
 
 * Covers the full range of poses of the object in question, with the ability to render
-  arbitrary poses
+  arbitrary poses on the fly
 * Can be tuned to vary scale, rotation, translation, lighting settings, and even occlusion
 * Is already segmented (at every possible pose) without the need for human labeling
 
