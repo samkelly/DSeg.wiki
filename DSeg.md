@@ -76,6 +76,15 @@ use synthetic renderings of 3D models to generate training data that:
 ![Hamina Missile Boat](http://i.imgur.com/xryMdTz.jpg?1)
 *3D rendering of a Hamina-class missile boat, one of the models used to train DSeg*
 
+## DSeg Feature Extraction
+
+In this section we outline the details of the DSeg feature extraction pipeline and comment
+on the major design decisions and possible future work and/or alterations.
+
+### DSeg: Step 1
+
+asdjfalk asjdflak jlk asdf
+
 ## Related Work
 
 Of particular importance to this project are the original SLIC superpixel segmentation
@@ -93,15 +102,6 @@ In [7], the authors leverage a similar synthetic data scheme whereby commodity 3
 are used to augment and/or replace real-world images in lieu of sufficient training data.
 This idea first appeared in the 2014 RAPTOR technical report [8], from which this project
 originally evolved.
-
-## DSeg Feature Extraction
-
-In this section we outline the details of the DSeg feature extraction pipeline and comment
-on the major design decisions and possible future work and/or alterations.
-
-### DSeg: Step 1
-
-asdjfalk asjdflak jlk asdf
 
 ## References
 
