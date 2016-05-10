@@ -61,7 +61,7 @@ From this example, several intuitions arise:
 
 ### Advantages of Synthetic Data
 
-When writing object detectors, it helps to have images that fully describe the full
+When writing object detectors, it helps to have images that fully describe the broad
 range of possible poses of the object in question. With real-world images, this is
 seldom possible, however the advent of readily available, high quality 3D models,
 and the maturity of modern 3D rendering pipelines has created ample opportunity to
