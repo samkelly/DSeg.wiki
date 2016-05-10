@@ -37,7 +37,7 @@ and boundaries in the image will fall on some boundary or another between two
 superpixels. This fact exposes an intriguing trade-off: after running the superpixel
 algorithm, we can rest assured that virtually all edges and boundaries of interest
 have been found *somewhere* encoded in our superpixels. That said, we unfortunately
-*also* have to deal with a large number of minor or imagined edges that are also
+*also* have to deal with a large number of minor or imagined edges that are
 included in the superpixel segmentation.
 
 ### Properties of Superpixels
