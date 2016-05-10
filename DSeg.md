@@ -28,7 +28,7 @@ frustrating. A chicken-and-egg scenario quickly arises:
 > On the other hand, how can you begin to understand the context and identity of
 an object, before determining its extents?
 
-### Superpixels
+### Superpixel Segmentation
 
 One "neat trick" that partially alleviates this issue is the superpixel segmentation
 algorithm. Superpixels arise from a clever, *over*-segmentation of the original image.
@@ -37,5 +37,18 @@ and boundaries in the image will fall on some boundary or another between two
 superpixels. This fact exposes an intriguing trade-off: after running the superpixel
 algorithm, we can rest assured that virtually all edges and boundaries of interest
 have been found *somewhere* encoded in our superpixels. That said, we unfortunately
-*also* have to deal with a large number of inconsequential or non-existent
-boundaries and edges.
+*also* have to deal with a large number of minor or imagined edges that are also
+included in the superpixel segmentation.
+
+### Properties of Superpixels
+
+Superpixels are extremely powerful because they often fall on important boundaries
+within the image, and tend to take on abnormal or unique shapes when they contain
+salient object features. For example, in the superpixel segmentation of the below
+aircraft carrier, notice that the most salient object features (the radar array,
+anchor, and railing of the carrier) are almost perfectly segmented by highly
+unique superpixels. Thus it could be said that:
+
+* Superpixels tend to hug salient features and edges in the image
+* Superpixels that differ greatly from the standard hexagonal (or rectangular)
+  shape tend to segment points of interest
