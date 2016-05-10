@@ -71,4 +71,4 @@ use synthetic renderings of 3D models to generate training data that:
 * Can be tuned to vary scale, rotation, translation, lighting settings, and even occlusion
 * Is already segmented (at every possible pose) without the need for human labeling
 
-![Hamina Missile Boat](http://tf3dm.com/imgd/l33395-hamina-35750.jpg)
+![Hamina Missile Boat](http://i.imgur.com/xryMdTz.jpg?1)
