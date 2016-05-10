@@ -50,7 +50,7 @@ anchor, and railing of the carrier) are almost perfectly segmented by highly
 unique superpixels.
 
 ![](https://storage.googleapis.com/durosoft-shared/delvr/contours_235.png)
-*A superpixel segmented aircraft carrier*
+*A superpixel segmented aircraft carrier. Salient features are made obvious by superpixels*
 
 From this example, several intuitions arise:
 * In general, superpixels tend to hug salient features and edges in the image
