@@ -24,6 +24,7 @@ between these crucial computer vision tasks and segmentation is undeniable, and 
 frustrating. A chicken-and-egg scenario quickly arises:
 
 > How can you properly find the outline of an object without knowing what it is?
+
 > On the other hand, how can you begin to understand the context and identity of
 an object, before determining its extents?
 
