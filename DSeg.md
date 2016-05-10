@@ -76,3 +76,12 @@ use synthetic renderings of 3D models to generate training data that:
 
 ![Hamina Missile Boat](http://i.imgur.com/xryMdTz.jpg?1)
 *3D rendering of a Hamina-class missile boat, one of the models used to train DSeg*
+
+## DSeg Features
+
+In this section we outline the details of the DSeg feature extraction pipeline and comment
+on the major design decisions and possible future work and/or alterations.
+
+## DSeg: Step 1
+
+asdjfalk asjdflak jlk asdf
