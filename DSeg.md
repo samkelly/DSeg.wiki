@@ -97,16 +97,26 @@ originally evolved.
 ## References
 
 1. Radhakrishna Achanta, Appu Shaji, Kevin Smith, Aurelien Lucchi, Pascal Fua, and Sabine
-   S`usstrunk, *SLIC Superpixels*, EPFL Technical Report 149300, June 2010
+   S`usstrunk, "SLIC Superpixels", *EPFL Technical Report 149300*. June 2010.
 
-2. Carl Yuheng Ren and Victor Adrian Prisacariu and Ian D Reid, *gSLICr: SLIC superpixels
-   at over 250Hz*, ArXiv e-prints, 1509.04232, September 2015
+2. Carl Yuheng Ren and Victor Adrian Prisacariu and Ian D Reid, "gSLICr: SLIC superpixels
+   at over 250Hz", *ArXiv e-prints, 1509.04232*. September 2015.
 
-7. Xingchao Peng, Baochen Sun, Karim Ali, Kate Saenko, *Learning Deep Object Detectors from
-   3D Models*, ArXiv e-prints, 1412.7122v4, October 2015
+3. "VLFeat", http://ivrl.epfl.ch/research/superpixels
 
-7. Sam Kelly, Jeff Byers, David Aha, *RAPTOR Technical Report*, NCARAI Technical Note, Navy
-   Center for Applied Research in Artificial Intelligence, September 2014
+4. "OpenCV", http://opencv.org/
+
+5. "Boost C++ Libraries", http://boost.org
+
+6. Long, Jonathan, Evan Shelhamer, and Trevor Darrell. "Fully convolutional networks for
+   semantic segmentation." *Proceedings of the IEEE Conference on Computer Vision and
+   Pattern Recognition*. 2015.
+
+7. Xingchao Peng, Baochen Sun, Karim Ali, Kate Saenko, "Learning Deep Object Detectors from
+   3D Models", *ArXiv e-prints, 1412.7122v4*. October 2015.
+
+8. Sam Kelly, Jeff Byers, David Aha, "RAPTOR Technical Report", *NCARAI Technical Note, Navy
+   Center for Applied Research in Artificial Intelligence*. September 2014
 
 ## DSeg Feature Extraction
 
