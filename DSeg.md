@@ -99,7 +99,7 @@ originally evolved.
 1. Radhakrishna Achanta, Appu Shaji, Kevin Smith, Aurelien Lucchi, Pascal Fua, and Sabine
    S`usstrunk, "SLIC Superpixels", *EPFL Technical Report 149300*. June 2010.
 
-2. Carl Yuheng Ren and Victor Adrian Prisacariu and Ian D Reid, "gSLICr: SLIC superpixels
+2. Carl Yuheng Ren, Victor Adrian Prisacariu, and Ian D Reid, "gSLICr: SLIC superpixels
    at over 250Hz", *ArXiv e-prints, 1509.04232*. September 2015.
 
 3. "VLFeat", http://ivrl.epfl.ch/research/superpixels
@@ -108,7 +108,7 @@ originally evolved.
 
 5. "Boost C++ Libraries", http://boost.org
 
-6. Long, Jonathan, Evan Shelhamer, and Trevor Darrell. "Fully convolutional networks for
+6. Jonathan Long, Evan Shelhamer, and Trevor Darrell. "Fully convolutional networks for
    semantic segmentation." *Proceedings of the IEEE Conference on Computer Vision and
    Pattern Recognition*. 2015.
 
