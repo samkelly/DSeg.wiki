@@ -140,12 +140,28 @@ the feature in question was up-scaled. The purpose of scale invariance is to hid
 all evidence that any sort of up-scaling or down-scaling has taken place
 
 ![ResizeContour Upscaling Demo](https://storage.googleapis.com/durosoft-shared/delvr/resizecontour%20demo.png)
-*Fig. 4: comparison of Bilinear interpolation and ResizeContour on up-scaling from 12x12
+*Fig. 4: comparison of image re-sizing algorithms up-scaling from 16x16
 
 #### ResizeContour
 
 ResizeContour is a simple, novel algorithm for up-scaling single color threshold images
-without pixelation or blurring. 
+with neither the pixelation introduced by nearest neighbor, nor the blurring introduced
+by bilinear interpolation. ResizeContour is how we up-scale superpixels (especially very
+small ones) in DSeg. The algorithm itself is relatively simple:
+
+1. Project each pixel from the original image to its new location in the larger image
+2. Find all the black (filled in) pixels among the 8 pixels immediately surrounding our
+   pixel in the original image
+3. Project the coordinates of these dark pixels to the new larger image
+4. Perform a polygon fill operation using this list of projected points
+
+
+
+Because we fill in overlapping polygons over each pixel in the image, this approach will
+only work if the entire image is of one uniform color. A side effect of this algorithm
+is that one pixel lines are usually erased from the resulting image, however this is good
+as it makes our features more block-like and more resistant to artifacts in the
+pre-segmented image.
 
 ## Related Work
 
