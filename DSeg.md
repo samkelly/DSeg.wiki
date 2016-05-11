@@ -22,7 +22,7 @@ DSeg has only been tested on Ubuntu 14.04. To install, do the following:
 1. Make sure you have CUDA installed and available (visit [https://developer.nvidia.com/cuda-downloads]   
    (https://developer.nvidia.com/cuda-downloads) for more info.
 2. Clone the DSeg repo `git clone git@github.com:samkelly/DSeg.git`
-3. `cd` into `DSeg/`
+3. `cd` into the local repo
 4. `./install_prerequisites.sh`
 
 You can now run the "delvr" command-line utility via `./build_run.sh`. You can customize
