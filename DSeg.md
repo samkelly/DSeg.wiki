@@ -172,7 +172,21 @@ superpixel size, this results in a 16 * 16 + 3 = 259 dimensional vector.
 
 ## Evaluation
 
-To evaluate the efficacy 
+To evaluate the efficacy
+
+
+## Installation
+
+DSeg has only been tested on Ubuntu 14.04. To install, do the following:
+
+1. Make sure you have CUDA installed and available (visit [https://developer.nvidia.com/cuda-downloads]   
+   (https://developer.nvidia.com/cuda-downloads) for more info.
+2. Clone the DSeg repo `git clone git@github.com:samkelly/DSeg.git`
+3. `cd` into the local repo
+4. `./install_prerequisites.sh`
+
+You can now run the "delvr" command-line utility via `./build_run.sh`. You can customize
+build_run.sh to carry out various DSeg related tasks (see commented out lines for examples).
 
 ## Related Work
 
