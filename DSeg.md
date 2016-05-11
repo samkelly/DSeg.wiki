@@ -112,15 +112,15 @@ positive examples, it is necessary to ignore superpixels that are not part of th
 however this is easy since we rendered translucent PNGs and merely need to ignore
 superpixels with transparent pixels.
 
+![Hamina Superpixel Segmentation Multiscale](https://storage.googleapis.com/durosoft-shared/delvr/hamina_scales.png)
+*Fig. 3: Superpixel segmentation is performed at multiple scales*
+
 For each valid superpixel found in the current image, we will eventually create a
 feature vector. Before passing these superpixel features on to the next pipeline
 stage, we calculate the *closest-to-average* RGB color for each superpixel. That is,
 we calculate for each superpixel the RGB color from its color palette that is closest
-to the mean RGB color across the entire superpixel. We measure distance simply using
+to the mean RGB color across the entire superpixel. We measure color distance simply using
 the 3D euclidean distance formula. Future work might explore LAB or other color spaces.
-
-![Hamina Superpixel Segmentation Multiscale](https://storage.googleapis.com/durosoft-shared/delvr/hamina_scales.png)
-*Fig. 3: Superpixel segmentation is performed at multiple scales*
 
 ### DSeg Step 3: Scale Invariance via ResizeContour
 
