@@ -15,6 +15,19 @@ DSeg, present preliminary experimental results, and discuss future work,
 additional enhancements, and alternate formulations that could help DSeg *make
 feature extraction great again!*
 
+## Installation
+
+DSeg has only been tested on Ubuntu 14.04. To install, do the following:
+
+1. Make sure you have CUDA installed and available (visit [https://developer.nvidia.com/cuda-downloads]   
+   (https://developer.nvidia.com/cuda-downloads) for more info.
+2. Clone the DSeg repo `git clone git@github.com:samkelly/DSeg.git`
+3. `cd` into `DSeg/`
+4. `./install_prerequisites.sh`
+
+You can now run the "delvr" command-line utility via `./build_run.sh`. You can customize
+build_run.sh to carry out various DSeg related tasks (see commented out lines for examples).
+
 ## Motivation
 
 Many who work or dabble in computer vision have noticed the intrinsic, deep coupling
@@ -170,6 +183,10 @@ Once the superpixel is re-sized to our decided canonical form, our feature vecto
 We store the thresholded values of the pixel grid, concatenated with three floats
 representing the RGB value of the *closest-to-average* color. For a 16 x 16 standard
 superpixel size, this results in a 16 * 16 + 3 = 259 dimensional vector.
+
+## Evaluation
+
+To evaluate the efficacy 
 
 ## Related Work
 
