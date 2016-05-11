@@ -96,7 +96,7 @@ distributed across the space off possible poses at 128 x 128, at a fixed camera 
 and with slightly variable lighting. The rendering of these images is covered in greater
 depth in [1].
 
-### Step 1: Segmentation
+### DSeg Step 1: Segmentation
 
 SLIC [3] is the state-of-the-art method for performing superpixel segmentation, whereas
 gSLICr [4] is a CUDA implementation of SLIC that can perform superpixel segmentation at
