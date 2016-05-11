@@ -157,7 +157,7 @@ small ones) in DSeg. The algorithm itself is relatively simple:
 
 
 ![Superpixel resizing via ResizeContour algorithm](https://storage.googleapis.com/durosoft-shared/delvr/segmentation_breakout.png)
-*Fig. 5: ResizeContour in action. The + signs represent pixels from original superpixel.
+*Fig. 5: ResizeContour in action. The + signs represent pixels from the original superpixel.
 
 
 Because we fill in overlapping polygons over each pixel in the image, this approach will
