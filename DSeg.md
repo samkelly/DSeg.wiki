@@ -182,6 +182,13 @@ slight variations in performance.
 
 ### Network Topology
 
+For our neural network, we used OpenCV's Multi-Layer Perceptron implementation. We used
+the recommended settings for Resilient Backpropagation (RPROP), which is known to converge
+more quickly than standard backpropagation, and has much fewer free parameters that need
+to be configured.
+
+![basic MLP setup](http://docs.opencv.org/2.4/_images/mlp.png)
+
 #### Input Layer
 
 For input data, we used the formulation discussed earlier, generating features from our
