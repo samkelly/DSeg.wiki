@@ -108,7 +108,12 @@ We run SLIC on each image in our training set with a constant regularization par
 4000 (so as to avoid over-sensitivity to illumination). We do this over a range of 25
 different grid sizes to ensure we capture all of the possible superpixel shapes that
 could occur within our object (or couldn't occur, in the case of negative examples). For
-positive examples, it is necessary to ignore superpixels that 
+positive examples, it is necessary to ignore superpixels that are not part of the object,
+however this is easy since we rendered translucent PNGs and merely need to ignore
+superpixels with transparent pixels.
+
+![Hamina Superpixel Segmentation Multiscale](https://storage.googleapis.com/durosoft-shared/delvr/hamina_scales.png)
+*Superpixel segmentation is performed at multiple scales*
 
 
 ## Related Work
