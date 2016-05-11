@@ -217,7 +217,7 @@ our object class, and a value of 0.5 or greater indicates the input was of our o
 The table below displays the accuracy results for the best network we were able to train for
 each of the 7 RAPTOR models.
 
-Model | Iterations | Accuracy
+Model | Training Epochs | Accuracy
 --- | --- | ---
 Hamina | 140 | 72.24%
 Halifax | 122 | 69.98%
