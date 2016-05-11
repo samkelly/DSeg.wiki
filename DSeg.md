@@ -139,6 +139,8 @@ This blurring or pixelation means that a neural network will be able to tell tha
 the feature in question was up-scaled. The purpose of scale invariance is to hide
 all evidence that any sort of up-scaling or down-scaling has taken place
 
+![ResizeContour Upscaling Demo](https://storage.googleapis.com/durosoft-shared/delvr/resizecontour_demo.png)
+
 ## Related Work
 
 Of particular importance to this project are the original SLIC superpixel segmentation
