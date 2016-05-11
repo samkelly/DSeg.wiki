@@ -50,7 +50,7 @@ anchor, and railing of the carrier) are almost perfectly segmented by highly
 unique superpixels.
 
 ![](https://storage.googleapis.com/durosoft-shared/delvr/contours_235.png)
-*A superpixel segmented aircraft carrier. Salient features are made obvious by the superpixels.*
+*Fig. 1: A superpixel segmented aircraft carrier. Salient features are made obvious by the superpixels.*
 
 From this example, several intuitions arise:
 * In general, superpixels tend to hug salient features and edges in the image
@@ -74,7 +74,7 @@ use synthetic renderings of 3D models to generate training data that:
 * Is easy to generate, no humans required once a 3D model is made
 
 ![Hamina Missile Boat](http://i.imgur.com/xryMdTz.jpg?1)
-*3D rendering of a Hamina-class missile boat, one of the models used to train DSeg*
+*Fig. 2: 3D rendering of a Hamina-class missile boat, one of the models used to train DSeg*
 
 ## DSeg Feature Extraction Pipeline
 
@@ -113,7 +113,7 @@ however this is easy since we rendered translucent PNGs and merely need to ignor
 superpixels with transparent pixels.
 
 ![Hamina Superpixel Segmentation Multiscale](https://storage.googleapis.com/durosoft-shared/delvr/hamina_scales.png)
-*Superpixel segmentation is performed at multiple scales*
+*Fig. 3: Superpixel segmentation is performed at multiple scales*
 
 
 ## Related Work
