@@ -166,6 +166,11 @@ is that one pixel lines are usually erased from the resulting image, however thi
 as it makes our features more block-like and more resistant to artifacts in the
 pre-segmented image.
 
+Once the superpixel is re-sized to our decided canonical form, our feature vector is ready.
+We store the thresholded values of the pixel grid, concatenated with three floats
+representing the RGB value of the *closest-to-average* color. For a 16 x 16 standard
+superpixel size, this results in a 16 * 16 + 3 = 259 dimensional vector.
+
 ## Related Work
 
 Of particular importance to this project are the original SLIC superpixel segmentation
