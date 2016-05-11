@@ -139,12 +139,13 @@ This blurring or pixelation means that a neural network will be able to tell tha
 the feature in question was up-scaled. The purpose of scale invariance is to hide
 all evidence that any sort of up-scaling or down-scaling has taken place
 
-![ResizeContour Upscaling Demo](https://storage.googleapis.com/durosoft-shared/delvr/resizecontour_demo.png)
+![ResizeContour Upscaling Demo](https://storage.googleapis.com/durosoft-shared/delvr/resizecontour%20demo.png)
 *Fig. 4: comparison of Bilinear interpolation and ResizeContour on up-scaling from 12x12
 
 #### ResizeContour
 
-ResizeContour is a novel algorithm 
+ResizeContour is a simple, novel algorithm for up-scaling single color threshold images
+without pixelation or blurring. 
 
 ## Related Work
 
