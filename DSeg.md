@@ -187,7 +187,9 @@ the recommended settings for Resilient Backpropagation (RPROP), which is known t
 more quickly than standard backpropagation, and has much fewer free parameters that need
 to be configured.
 
+<center>
 ![basic MLP setup](http://docs.opencv.org/2.4/_images/mlp.png)
+</center>
 
 #### Input Layer
 
