@@ -155,7 +155,8 @@ small ones) in DSeg. The algorithm itself is relatively simple:
 3. Project the coordinates of these dark pixels to the new larger image
 4. Perform a polygon fill operation using this list of projected points
 
-
+![Superpixel resizing via ResizeContour algorithm](https://storage.googleapis.com/durosoft-shared/delvr/segmentation_breakout.png)
+*Fig. 5: ResizeContour in action. The + signs represent pixels from original superpixel.
 
 Because we fill in overlapping polygons over each pixel in the image, this approach will
 only work if the entire image is of one uniform color. A side effect of this algorithm
