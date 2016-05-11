@@ -172,7 +172,12 @@ superpixel size, this results in a 16 * 16 + 3 = 259 dimensional vector.
 
 ## Evaluation
 
-To evaluate the efficacy
+To evaluate the efficacy of DSeg as a general purpose feature, we constructed a simple
+experiment that trains (using RPROP) a standard feed-forward Multi-Layer Perceptron to
+take a single DSeg feature as input and output a single value indicating either that
+the feature belongs to an instance of our object, or that it is background noise and/or
+part of an unknown object. We conducted this same experiment on each of the 7 models used
+in RAPTOR ([here](https://github.com/samkelly/raptor/tree/master/data/models)).
 
 
 ## Installation
