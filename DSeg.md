@@ -177,8 +177,30 @@ experiment that trains (using RPROP) a standard feed-forward Multi-Layer Percept
 take a single DSeg feature as input and output a single value indicating either that
 the feature belongs to an instance of our object, or that it is background noise and/or
 part of an unknown object. We conducted this same experiment on each of the 7 models used
-in RAPTOR ([here](https://github.com/samkelly/raptor/tree/master/data/models)).
+in RAPTOR ([here](https://github.com/samkelly/raptor/tree/master/data/models)) and observed
+slight variations in performance.
 
+### Network Topology
+
+#### Input Layer
+
+For input data, we used the formulation discussed earlier, generating features from our
+27,000 positive input examples, and generating features from 2,000 negative input examples
+randomly selected from SUN2012. When a feature is sent to our neural network, it is
+processed as a 259-dimensional vector of floats, where the input grid is represented as
+0.0's and 1.0's, and the RGB color is represented as three floats.
+
+#### Hidden Layer
+
+We found that a hidden layer consisting of 48 neurons was sufficient. While we experimented
+with networks with many more neurons (and hidden layers), none seemed to have any advantage
+over our 48 hidden neuron setup. For an activation function throughout the network, we used
+the classic hyperbolic tangent function.
+
+#### Output Layer
+
+We used a single output neuron, where a value less than 0.5 indicates the input was not of
+our object class, and a value of 0.5 or greater indicates the input was of our object class.
 
 ## Installation
 
