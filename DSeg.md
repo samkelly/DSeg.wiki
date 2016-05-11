@@ -140,6 +140,9 @@ the feature in question was up-scaled. The purpose of scale invariance is to hid
 all evidence that any sort of up-scaling or down-scaling has taken place
 
 ![ResizeContour Upscaling Demo](https://storage.googleapis.com/durosoft-shared/delvr/resizecontour_demo.png)
+*Fig. 4: comparison of Bilinear interpolation and ResizeContour on up-scaling from 12x12
+
+ResizeContour is a novel algorithm 
 
 ## Related Work
 
