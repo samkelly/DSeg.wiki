@@ -10,23 +10,9 @@ superpixels, and encodes this information in a compact feature vector.
 
 While this project is only in its infancy, DSeg has already shown promising
 results on superpixel-wise object detection (is superpixel A part of an instance
-of object class B?). Below we derive, through demonstration, the basic form of
-DSeg, present preliminary experimental results, and discuss future work,
-additional enhancements, and alternate formulations that could help DSeg *make
-feature extraction great again!*
-
-## Installation
-
-DSeg has only been tested on Ubuntu 14.04. To install, do the following:
-
-1. Make sure you have CUDA installed and available (visit [https://developer.nvidia.com/cuda-downloads]   
-   (https://developer.nvidia.com/cuda-downloads) for more info.
-2. Clone the DSeg repo `git clone git@github.com:samkelly/DSeg.git`
-3. `cd` into the local repo
-4. `./install_prerequisites.sh`
-
-You can now run the "delvr" command-line utility via `./build_run.sh`. You can customize
-build_run.sh to carry out various DSeg related tasks (see commented out lines for examples).
+of object class B?). Below we cover the implementation details of DSeg, present
+preliminary experimental results, and discuss future work and additional
+enhancements that could help DSeg *make feature extraction great again!*
 
 ## Motivation
 
