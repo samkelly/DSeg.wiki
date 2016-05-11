@@ -218,7 +218,6 @@ The table below displays the accuracy results for the best network we were able 
 each of the 7 RAPTOR models.
 
 Model | Iterations | Accuracy
--------------------------------
 Hamina | 140 | 72.24%
 Halifax | 122 | 69.98%
 Kirov | 137 | 71.31%
