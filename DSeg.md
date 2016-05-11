@@ -122,9 +122,12 @@ we calculate for each superpixel the RGB color from its color palette that is cl
 to the mean RGB color across the entire superpixel. We measure color distance simply using
 the 3D euclidean distance formula. Future work might explore LAB or other color spaces.
 
-### DSeg Step 3: Scale Invariance via ResizeContour
+In practice, stage 2 yields approx. 700 features per positive input image, depending on
+the model and viewing angle.
 
+### DSeg Step 2: Scale Invariance via ResizeContour
 
+To obtain scale invariance for our features, we must normalize all of our superpixels 
 
 
 ## Related Work
