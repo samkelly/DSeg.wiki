@@ -122,13 +122,22 @@ we calculate for each superpixel the RGB color from its color palette that is cl
 to the mean RGB color across the entire superpixel. We measure color distance simply using
 the 3D euclidean distance formula. Future work might explore LAB or other color spaces.
 
-In practice, stage 2 yields approx. 700 features per positive input image, depending on
-the model and viewing angle.
+In practice, stage 2 yields approximately 700 features per positive input image, depending
+on the model and viewing angle.
 
 ### DSeg Step 2: Scale Invariance via ResizeContour
 
-To obtain scale invariance for our features, we must normalize all of our superpixels 
+To obtain scale invariance for our features, we must normalize all of our superpixel
+features to the same square grid size. For this project, we used a 16 x 16 pixel grid.
 
+A naive approach to this normalization phase would be to use an off-the-shelf image
+re-sizing routine, such as bicubic or bilinear interpolation. In practice, we found
+that these algorithms, along with nearest neighbor and other alternatives all result
+in either excessive blurring or pixelation when up-scaling very small features (which
+are quite common in DSeg, as most features are approximately 6 x 6 pixels in size.
+This blurring or pixelation means that a neural network will be able to tell that
+the feature in question was up-scaled. The purpose of scale invariance is to hide
+all evidence that any sort of up-scaling or down-scaling has taken place
 
 ## Related Work
 
